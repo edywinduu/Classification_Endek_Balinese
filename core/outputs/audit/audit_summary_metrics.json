@@ -1,0 +1,38 @@
+{
+  "total_images": 1167,
+  "total_xmls": 1167,
+  "paired_files": 1167,
+  "orphan_jpg": 0,
+  "orphan_xml": 0,
+  "corrupt_jpg": 0,
+  "corrupt_xml": 0,
+  "prefix_xml_match_count": 1163,
+  "prefix_xml_match_pct": 99.6572,
+  "single_object_images": 1166,
+  "multi_object_images": 1,
+  "single_object_pct": 99.9143,
+  "unique_class_per_image_pct": 100.0,
+  "area_ratio_stats": {
+    "Mean Area Ratio": 0.996637,
+    "Std Area Ratio": 0.002713,
+    "Min Area Ratio": 0.937595,
+    "Q1 (25%)": 0.996877,
+    "Median (50%)": 0.996877,
+    "Q3 (75%)": 0.996877,
+    "Max Area Ratio": 0.996877,
+    "Pct Area Ratio >= 0.80": 100.0,
+    "Pct Area Ratio >= 0.90": 100.0,
+    "Pct Area Ratio >= 0.95": 99.91431,
+    "Pct Area Ratio >= 0.98": 99.400171
+  },
+  "leakage": {
+    "train_unique_stems": 480,
+    "valid_unique_stems": 105,
+    "test_unique_stems": 102,
+    "overlap_train_valid": 0,
+    "overlap_train_test": 0,
+    "overlap_valid_test": 0,
+    "md5_cross_split_overlap": 0
+  },
+  "recommended_extraction_mode": "whole_image"
+}

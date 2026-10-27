@@ -1,0 +1,133 @@
+# ==============================================================================
+# .gitignore — Classification Endek Project (EfficientNetV2-S)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. DATASET MENTAH & CITRA HASIL PROSES (UKURAN BESAR)
+# ------------------------------------------------------------------------------
+# Dataset mentah Pascal VOC asli
+Endek Dataset Anoted-Single.v1-v1-single-anotation.voc/
+Endek\ Dataset\ Anoted-Single.v1-v1-single-anotation.voc/
+data/
+dataset/
+datasets/
+raw_data/
+
+# Format arsip dataset
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Sub-folder citra hasil ekstraksi klasifikasi ImageFolder (1.167 citra)
+outputs/dataset_classification/train/
+outputs/dataset_classification/valid/
+outputs/dataset_classification/test/
+
+# Jangan abaikan file metadata manifest & ringkasan statistik dataset
+!outputs/dataset_classification/*.csv
+!outputs/dataset_classification/*.json
+
+# Citra uji lokal/sementara di root direktori
+riyal.jpeg
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# Kecualikan gambar visualisasi resmi dan grafik laporan agar tetap tersimpan di Git
+!outputs/audit/*.png
+!outputs/evaluation/efficientnetv2_s/*.png
+!outputs/visualisasi/tahap_klasifikasi/*.png
+!docs/**/*.png
+
+# ------------------------------------------------------------------------------
+# 2. BOBOT MODEL DEEP LEARNING (CHECKPOINTS > 200MB)
+# ------------------------------------------------------------------------------
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+*.engine
+*.h5
+*.keras
+outputs/models/**/*.pth
+outputs/models/**/*.pt
+
+# Kecualikan log CSV & ringkasan JSON riwayat pelatihan agar performa tetap terlacak
+!outputs/models/**/training_history.csv
+!outputs/models/**/training_summary.json
+
+# ------------------------------------------------------------------------------
+# 3. PYTHON & LINGKUNGAN VIRTUAL
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+virtualenv/
+
+# Packaging & build
+build/
+dist/
+wheels/
+*.egg
+*.egg-info/
+.eggs/
+
+# ------------------------------------------------------------------------------
+# 4. JUPYTER NOTEBOOK
+# ------------------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# Catatan: File *.ipynb di dalam notebooks/ TETAP dilacak (Single Source of Truth)
+
+# ------------------------------------------------------------------------------
+# 5. IDE & EDITOR (VS Code, JetBrains, dll.)
+# ------------------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------------------------
+# 6. FILE SISTEM OPERASI & TEMPORARY
+# ------------------------------------------------------------------------------
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash-*
+
+# Log & Scratch files
+*.log
+logs/
+scratch/
+.tmp/
+temp/

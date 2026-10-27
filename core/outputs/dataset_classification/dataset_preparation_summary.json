@@ -1,0 +1,31 @@
+{
+  "dataset_root": "outputs\\dataset_classification",
+  "active_extraction_mode": "whole_image",
+  "supported_extraction_modes": [
+    "whole_image",
+    "bbox_crop"
+  ],
+  "input_resolution": [
+    384,
+    384
+  ],
+  "class_to_idx": {
+    "dekoratif": 0,
+    "fauna": 1,
+    "flora": 2,
+    "geometris": 3
+  },
+  "class_weights_train": {
+    "dekoratif": 0.648649,
+    "fauna": 1.37931,
+    "flora": 1.008403,
+    "geometris": 1.348315
+  },
+  "split_totals": {
+    "train": 960,
+    "valid": 105,
+    "test": 102,
+    "total": 1167
+  },
+  "relabeled_files_count": 4
+}

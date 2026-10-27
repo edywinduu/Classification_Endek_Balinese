@@ -1,0 +1,51 @@
+{
+  "checkpoint_evaluated": "outputs\\models\\resnet50\\best_model.pth",
+  "architecture": "resnet50.a1_in1k",
+  "best_epoch": 22,
+  "validation_metrics_at_best_epoch": {
+    "val_acc_pct": 83.81,
+    "val_macro_f1_pct": 83.15,
+    "val_macro_precision_pct": 81.02,
+    "val_macro_recall_pct": 86.34
+  },
+  "test_samples": 102,
+  "correct_predictions": 84,
+  "misclassified_predictions": 18,
+  "overall_accuracy_pct": 82.35,
+  "macro_metrics_pct": {
+    "precision": 79.74,
+    "recall": 80.97,
+    "specificity": 93.89,
+    "f1_score": 80.19,
+    "roc_auc_ovr": 95.39,
+    "pr_auc_ap": 89.75
+  },
+  "weighted_metrics_pct": {
+    "precision": 82.98,
+    "recall": 82.35,
+    "specificity": 93.22,
+    "f1_score": 82.55,
+    "roc_auc_ovr": 95.16,
+    "pr_auc_ap": 90.64
+  },
+  "probability_analysis": {
+    "correct_mean_confidence": 0.8089,
+    "misclassified_mean_confidence": 0.612,
+    "correct_mean_margin": 0.6994,
+    "misclassified_mean_margin": 0.3455,
+    "correct_mean_entropy_bits": 0.839,
+    "misclassified_mean_entropy_bits": 1.2943,
+    "ece_10_bins": 0.0639,
+    "mce_10_bins": 0.3734,
+    "brier_score": 0.2544,
+    "ambiguous_count": 35
+  },
+  "computational_efficiency": {
+    "total_parameters": 23516228,
+    "checkpoint_size_mb": 269.56,
+    "peak_inference_vram_mb": 897.08,
+    "latency_single_img_ms": 10.082,
+    "latency_batch_per_img_ms": 6.515,
+    "throughput_imgs_per_sec": 153.49
+  }
+}

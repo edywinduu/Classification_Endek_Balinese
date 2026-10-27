@@ -1,0 +1,92 @@
+﻿# ==============================================================================
+# CENTRALIZED CONFIGURATION: Pure Single-Label Image Classification
+# Architecture : EfficientNetV2-S (timm)
+# Dataset      : Balinese Endek Woven Fabric (4 Motif Classes)
+# ==============================================================================
+
+project:
+  name: "Classification_Endek_EfficientNetV2_S"
+  paradigm: "Pure Single-Label Image Classification"
+  seed: 42
+
+paths:
+  raw_dataset_dir: "dataset"
+  audit_output_dir: "outputs/audit"
+  classification_dataset_dir: "outputs/dataset_classification"
+  model_output_dir: "outputs/models/efficientnetv2_s"
+  evaluation_output_dir: "outputs/evaluation/efficientnetv2_s"
+  visualization_output_dir: "outputs/visualisasi/tahap_klasifikasi"
+  docs_dir: "docs"
+  progress_dir: "progress"
+
+dataset:
+  splits:
+    - "train"
+    - "valid"
+    - "test"
+  classes:
+    - "dekoratif"
+    - "fauna"
+    - "flora"
+    - "geometris"
+  num_classes: 4
+  input_size: 384
+  image_size: [384, 384]
+  # Opsi mode ekstraksi:
+  # - "whole_image": Menyalin .jpg utuh berdasarkan kelasnya dan mengabaikan koordinat .xml
+  # - "bbox_crop"  : Memotong area motif sesuai <bndbox> di .xml sebelum disimpan ke folder kelas
+  extraction_mode: "whole_image"
+  supported_extraction_modes:
+    - "whole_image"
+    - "bbox_crop"
+  area_ratio_whole_image_threshold: 0.80
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+augmentation:
+  train:
+    random_resized_crop_scale: [0.80, 1.0]
+    random_horizontal_flip_p: 0.5
+    color_jitter:
+      brightness: 0.15
+      contrast: 0.15
+      saturation: 0.15
+      hue: 0.05
+  eval:
+    resize_size: 416
+    center_crop_size: 384
+
+model:
+  architecture: "tf_efficientnetv2_s.in21k_ft_in1k"
+  fallback_architecture: "rw_efficientnetv2_s"
+  pretrained: true
+  num_classes: 4
+  drop_rate: 0.2
+  drop_path_rate: 0.1
+
+training:
+  batch_size: 16
+  epochs: 25
+  optimizer: "AdamW"
+  lr: 0.0003
+  backbone_lr: 0.0001
+  weight_decay: 0.01
+  label_smoothing: 0.1
+  use_class_weights: true
+  scheduler: "CosineAnnealingLR"
+  warmup_epochs: 3
+  min_lr: 0.000001
+  use_amp: true
+  grad_clip_norm: 1.0
+  num_workers: 0
+  pin_memory: true
+  save_best_metric: "val_f1_macro"
+  best_model_filename: "best_model.pth"
+  last_model_filename: "last_model.pth"
+  history_filename: "training_history.csv"
+
+evaluation:
+  probabilities_csv: "test_probabilities_detail.csv"
+  ece_num_bins: 10
+  low_confidence_threshold: 0.70
+  ambiguous_margin_threshold: 0.25
