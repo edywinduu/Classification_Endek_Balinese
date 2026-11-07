@@ -1,0 +1,5 @@
+Model,Status Kalibrasi,Temperature (T),Val Top-1 Acc (%),Val ECE (%),Val Brier,Val NLL,Test Top-1 Acc (%),Test ECE (%),Test MCE (%),Test Brier,Test NLL,Test Mean Conf (%)
+EfficientNetV2-S (Baseline),Sebelum Kalibrasi (T = 1.000),1.0,85.71,10.34,0.2487,0.512,85.29,10.79,34.05,0.2113,0.4244,76.27
+EfficientNetV2-S (Baseline),Sesudah Temp. Scaling (T* = 0.760),0.76,85.71,3.39,0.2345,0.4793,85.29,5.81,22.77,0.1986,0.3753,82.87
+ResNet50 (Baseline),Sebelum Kalibrasi (T = 1.000),1.0,83.81,9.84,0.2555,0.5222,82.35,6.39,37.38,0.2544,0.5025,77.41
+ResNet50 (Baseline),Sesudah Temp. Scaling (T* = 0.695),0.695,83.81,6.22,0.2475,0.5271,82.35,4.57,49.83,0.2458,0.4917,85.46

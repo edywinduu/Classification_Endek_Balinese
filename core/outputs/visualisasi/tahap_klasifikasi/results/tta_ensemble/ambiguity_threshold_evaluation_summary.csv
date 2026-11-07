@@ -1,0 +1,5 @@
+Skema Inferensi,Top-1 Acc Standar (%),Sampel Definite (Conf>=60% & ΔP>=0.35),Akurasi pada Sampel Definite (%),Sampel Ambigu (Top-2 Flag),Top-2 Hit pada Sampel Ambigu (%),Akurasi Komposit (Definite Top-1 + Ambiguous Top-2) (%),Dari 15 Error Tahap 4 -> Terkoreksi Jadi Benar,Dari 15 Error Tahap 4 -> Tertangkap Filter Ambigu,Dari 15 Error Tahap 4 -> Terkoreksi ATAU Tertangkap Filter,Error Aktif yang Tertangkap Filter
+"1. EfficientNetV2-S Baseline (Tahap 4, T=1.0)",85.29,78 (76.5%),96.15,24 (23.5%),91.67,95.1,0 / 15 (0.0%),12 / 15 (80.0%),12 / 15 (80.0%),12 / 15 (80.0%)
+2. EfficientNetV2-S + Multi-Crop TTA + TempScaling,87.25,83 (81.4%),92.77,19 (18.6%),94.74,93.14,2 / 15 (13.3%),9 / 15 (60.0%),9 / 15 (60.0%),7 / 13 (53.8%)
+3. Soft-Voting Ensemble (w=0.44) + TTA (Unscaled Soft-Vote),88.24,77 (75.5%),94.81,25 (24.5%),92.0,94.12,5 / 15 (33.3%),12 / 15 (80.0%),12 / 15 (80.0%),8 / 12 (66.7%)
+4. Soft-Voting Ensemble (w=0.44) + TTA + TempScaling (T*=0.865),88.24,81 (79.4%),93.83,21 (20.6%),90.48,93.14,5 / 15 (33.3%),11 / 15 (73.3%),11 / 15 (73.3%),7 / 12 (58.3%)

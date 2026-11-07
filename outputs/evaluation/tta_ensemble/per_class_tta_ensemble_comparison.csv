@@ -1,0 +1,5 @@
+Kelas Motif,Support (Test),EffNetV2-S Base F1 (%),ResNet50 Base F1 (%),EffNetV2-S + TTA F1 (%),Ensemble + TTA Prec (%),Ensemble + TTA Recall (%),Ensemble + TTA F1 (%),Ensemble + TTA ROC-AUC (%),Delta F1 (Ens+TTA - EffBase) (%)
+dekoratif,38,85.33,83.12,88.0,89.47,89.47,89.47,97.29,4.14
+fauna,11,78.26,66.67,78.26,75.0,81.82,78.26,95.3,0.0
+flora,32,83.87,85.25,85.71,93.1,84.38,88.52,95.8,4.65
+geometris,21,90.91,85.71,93.02,86.96,95.24,90.91,99.41,0.0
