@@ -1,0 +1,36 @@
+{
+  "checkpoint_evaluated": "core\\outputs\\models\\efficientnetv2_s\\best_model.pth",
+  "best_epoch": 18,
+  "test_samples": 97,
+  "correct_predictions": 76,
+  "misclassified_predictions": 21,
+  "overall_accuracy_pct": 78.35,
+  "macro_metrics_pct": {
+    "precision": 78.84,
+    "recall": 78.29,
+    "specificity": 92.74,
+    "f1_score": 78.06,
+    "roc_auc_ovr": 95.44,
+    "pr_auc_ap": 89.88
+  },
+  "weighted_metrics_pct": {
+    "precision": 78.97,
+    "recall": 78.35,
+    "specificity": 92.63,
+    "f1_score": 78.09,
+    "roc_auc_ovr": 95.45,
+    "pr_auc_ap": 89.7
+  },
+  "probability_analysis": {
+    "correct_mean_confidence": 0.8387,
+    "misclassified_mean_confidence": 0.5781,
+    "correct_mean_margin": 0.7387,
+    "misclassified_mean_margin": 0.3163,
+    "correct_mean_entropy_bits": 0.7078,
+    "misclassified_mean_entropy_bits": 1.4101,
+    "ece_10_bins": 0.0637,
+    "mce_10_bins": 0.3601,
+    "brier_score": 0.2765,
+    "ambiguous_count": 32
+  }
+}

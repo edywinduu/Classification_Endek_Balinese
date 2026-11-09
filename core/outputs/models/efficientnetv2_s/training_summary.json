@@ -15,22 +15,22 @@
   "label_smoothing": 0.1,
   "use_class_weights": true,
   "use_amp": true,
-  "total_training_time_sec": 807.9,
-  "best_epoch": 20,
+  "total_training_time_sec": 628.2,
+  "best_epoch": 18,
   "best_metrics": {
-    "train_loss": 0.42251,
-    "val_loss": 0.753092,
-    "train_acc": 0.997917,
-    "val_acc": 0.857143,
-    "val_f1_macro": 0.858396,
-    "val_precision_macro": 0.851124,
-    "val_recall_macro": 0.877273
+    "train_loss": 0.49594,
+    "val_loss": 0.779098,
+    "train_acc": 0.960836,
+    "val_acc": 0.824742,
+    "val_f1_macro": 0.828771,
+    "val_precision_macro": 0.828343,
+    "val_recall_macro": 0.82967
   },
   "last_metrics": {
-    "train_loss": 0.415938,
-    "val_loss": 0.744435,
-    "train_acc": 0.998958,
-    "val_acc": 0.828571,
-    "val_f1_macro": 0.81765
+    "train_loss": 0.463424,
+    "val_loss": 0.783122,
+    "train_acc": 0.980418,
+    "val_acc": 0.824742,
+    "val_f1_macro": 0.824657
   }
 }

@@ -1,5 +1,5 @@
 {
-  "dataset_root": "outputs\\dataset_classification",
+  "dataset_root": "core\\outputs\\dataset_classification",
   "active_extraction_mode": "whole_image",
   "supported_extraction_modes": [
     "whole_image",
@@ -16,16 +16,16 @@
     "geometris": 3
   },
   "class_weights_train": {
-    "dekoratif": 0.648649,
-    "fauna": 1.37931,
-    "flora": 1.008403,
-    "geometris": 1.348315
+    "dekoratif": 0.903302,
+    "fauna": 1.058011,
+    "flora": 0.903302,
+    "geometris": 1.189441
   },
   "split_totals": {
-    "train": 960,
-    "valid": 105,
-    "test": 102,
-    "total": 1167
+    "train": 766,
+    "valid": 97,
+    "test": 97,
+    "total": 960
   },
-  "relabeled_files_count": 4
+  "relabeled_files_count": 0
 }

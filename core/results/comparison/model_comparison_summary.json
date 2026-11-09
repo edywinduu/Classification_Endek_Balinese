@@ -1,0 +1,190 @@
+{
+  "winner_primary_metric_test_macro_f1": "ResNet50",
+  "efficientnetv2_s": {
+    "training_summary": {
+      "architecture": "tf_efficientnetv2_s.in21k_ft_in1k",
+      "input_resolution": [
+        384,
+        384
+      ],
+      "total_parameters": 20182612,
+      "trainable_parameters": 20182612,
+      "device": "cuda (NVIDIA GeForce RTX 5050 Laptop GPU)",
+      "epochs": 25,
+      "batch_size": 16,
+      "head_lr": 0.0003,
+      "backbone_lr": 0.0001,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "use_class_weights": true,
+      "use_amp": true,
+      "total_training_time_sec": 628.2,
+      "best_epoch": 18,
+      "best_metrics": {
+        "train_loss": 0.49594,
+        "val_loss": 0.779098,
+        "train_acc": 0.960836,
+        "val_acc": 0.824742,
+        "val_f1_macro": 0.828771,
+        "val_precision_macro": 0.828343,
+        "val_recall_macro": 0.82967
+      },
+      "last_metrics": {
+        "train_loss": 0.463424,
+        "val_loss": 0.783122,
+        "train_acc": 0.980418,
+        "val_acc": 0.824742,
+        "val_f1_macro": 0.824657
+      }
+    },
+    "test_evaluation_summary": {
+      "checkpoint_evaluated": "core\\outputs\\models\\efficientnetv2_s\\best_model.pth",
+      "best_epoch": 18,
+      "test_samples": 97,
+      "correct_predictions": 76,
+      "misclassified_predictions": 21,
+      "overall_accuracy_pct": 78.35,
+      "macro_metrics_pct": {
+        "precision": 78.84,
+        "recall": 78.29,
+        "specificity": 92.74,
+        "f1_score": 78.06,
+        "roc_auc_ovr": 95.44,
+        "pr_auc_ap": 89.88
+      },
+      "weighted_metrics_pct": {
+        "precision": 78.97,
+        "recall": 78.35,
+        "specificity": 92.63,
+        "f1_score": 78.09,
+        "roc_auc_ovr": 95.45,
+        "pr_auc_ap": 89.7
+      },
+      "probability_analysis": {
+        "correct_mean_confidence": 0.8387,
+        "misclassified_mean_confidence": 0.5781,
+        "correct_mean_margin": 0.7387,
+        "misclassified_mean_margin": 0.3163,
+        "correct_mean_entropy_bits": 0.7078,
+        "misclassified_mean_entropy_bits": 1.4101,
+        "ece_10_bins": 0.0637,
+        "mce_10_bins": 0.3601,
+        "brier_score": 0.2765,
+        "ambiguous_count": 32
+      }
+    },
+    "benchmark": {
+      "architecture": "tf_efficientnetv2_s.in21k_ft_in1k",
+      "total_parameters": 20182612,
+      "total_parameters_millions": 20.18,
+      "checkpoint_size_mb": 232.2,
+      "peak_inference_vram_mb": 727.67,
+      "latency_single_img_ms": 14.43,
+      "latency_batch_per_img_ms": 5.1,
+      "throughput_imgs_per_sec": 196.26
+    }
+  },
+  "resnet50": {
+    "training_summary": {
+      "architecture": "resnet50.a1_in1k",
+      "pretrained_source": "timm/resnet50.a1_in1k",
+      "pretrained_url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-rsb-weights/resnet50_a1_0-14fe96d1.pth",
+      "input_resolution": [
+        384,
+        384
+      ],
+      "total_parameters": 23516228,
+      "trainable_parameters": 23516228,
+      "checkpoint_size_mb": 269.56,
+      "peak_training_vram_mb": 2498.06,
+      "device": "cuda (NVIDIA GeForce RTX 5050 Laptop GPU)",
+      "epochs": 25,
+      "batch_size": 16,
+      "head_lr": 0.0003,
+      "backbone_lr": 0.0001,
+      "weight_decay": 0.01,
+      "label_smoothing": 0.1,
+      "use_class_weights": true,
+      "use_amp": true,
+      "total_training_time_sec": 620.55,
+      "best_epoch": 15,
+      "best_metrics": {
+        "train_loss": 0.699082,
+        "val_loss": 0.756376,
+        "train_acc": 0.814621,
+        "val_acc": 0.762887,
+        "val_f1_macro": 0.7598,
+        "val_precision_macro": 0.762652,
+        "val_recall_macro": 0.761192
+      },
+      "last_metrics": {
+        "train_loss": 0.666712,
+        "val_loss": 0.782808,
+        "train_acc": 0.828982,
+        "val_acc": 0.752577,
+        "val_f1_macro": 0.746628
+      }
+    },
+    "test_evaluation_summary": {
+      "checkpoint_evaluated": "core\\outputs\\models\\resnet50\\best_model.pth",
+      "architecture": "resnet50.a1_in1k",
+      "best_epoch": 15,
+      "validation_metrics_at_best_epoch": {
+        "val_acc_pct": 76.29,
+        "val_macro_f1_pct": 75.98,
+        "val_macro_precision_pct": 76.27,
+        "val_macro_recall_pct": 76.12
+      },
+      "test_samples": 97,
+      "correct_predictions": 77,
+      "misclassified_predictions": 20,
+      "overall_accuracy_pct": 79.38,
+      "macro_metrics_pct": {
+        "precision": 79.48,
+        "recall": 79.55,
+        "specificity": 93.16,
+        "f1_score": 78.91,
+        "roc_auc_ovr": 95.62,
+        "pr_auc_ap": 88.23
+      },
+      "weighted_metrics_pct": {
+        "precision": 80.04,
+        "recall": 79.38,
+        "specificity": 93.26,
+        "f1_score": 79.14,
+        "roc_auc_ovr": 95.51,
+        "pr_auc_ap": 88.12
+      },
+      "probability_analysis": {
+        "correct_mean_confidence": 0.7902,
+        "misclassified_mean_confidence": 0.5918,
+        "correct_mean_margin": 0.6668,
+        "misclassified_mean_margin": 0.3207,
+        "correct_mean_entropy_bits": 0.886,
+        "misclassified_mean_entropy_bits": 1.3348,
+        "ece_10_bins": 0.0892,
+        "mce_10_bins": 0.249,
+        "brier_score": 0.2848,
+        "ambiguous_count": 35
+      },
+      "computational_efficiency": {
+        "total_parameters": 23516228,
+        "checkpoint_size_mb": 269.56,
+        "peak_inference_vram_mb": 897.08,
+        "latency_single_img_ms": 7.34,
+        "latency_batch_per_img_ms": 5.426,
+        "throughput_imgs_per_sec": 184.28
+      }
+    },
+    "benchmark": {
+      "architecture": "resnet50.a1_in1k",
+      "total_parameters": 23516228,
+      "total_parameters_millions": 23.52,
+      "checkpoint_size_mb": 269.56,
+      "peak_inference_vram_mb": 894.08,
+      "latency_single_img_ms": 5.4,
+      "latency_batch_per_img_ms": 4.79,
+      "throughput_imgs_per_sec": 208.6
+    }
+  }
+}

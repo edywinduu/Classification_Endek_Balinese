@@ -1,0 +1,94 @@
+﻿# ==============================================================================
+# CENTRALIZED CONFIGURATION: Pure Single-Label Image Classification
+# Architecture : ResNet50 (timm / torchvision Comparison Baseline)
+# Dataset      : Balinese Endek Woven Fabric (4 Motif Classes)
+# Fair Experiment Design: Identical splits, seed, resolution, and training recipe
+#                         to configs/efficientnetv2_s_config.yaml
+# ==============================================================================
+
+project:
+  name: "Classification_Endek_ResNet50"
+  paradigm: "Pure Single-Label Image Classification"
+  seed: 42
+
+paths:
+  raw_dataset_dir: "dataset_2"
+  audit_output_dir: "outputs/audit"
+  classification_dataset_dir: "outputs/dataset_classification"
+  model_output_dir: "outputs/models/resnet50"
+  evaluation_output_dir: "outputs/evaluation/resnet50"
+  visualization_output_dir: "outputs/visualisasi/resnet50"
+  comparison_output_dir: "outputs/comparison"
+  results_root_dir: "results"
+  docs_dir: "docs"
+  progress_dir: "progress"
+
+dataset:
+  splits:
+    - "train"
+    - "valid"
+    - "test"
+  classes:
+    - "dekoratif"
+    - "fauna"
+    - "flora"
+    - "geometris"
+  num_classes: 4
+  input_size: 384
+  image_size: [384, 384]
+  extraction_mode: "whole_image"
+  supported_extraction_modes:
+    - "whole_image"
+    - "bbox_crop"
+  area_ratio_whole_image_threshold: 0.80
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+augmentation:
+  train:
+    random_resized_crop_scale: [0.80, 1.0]
+    random_horizontal_flip_p: 0.5
+    color_jitter:
+      brightness: 0.15
+      contrast: 0.15
+      saturation: 0.15
+      hue: 0.05
+  eval:
+    resize_size: 416
+    center_crop_size: 384
+
+model:
+  architecture: "resnet50.a1_in1k"
+  fallback_architecture: "resnet50"
+  pretrained: true
+  pretrained_source: "timm/resnet50.a1_in1k (ResNet Strikes Back A1 recipe, ImageNet-1k pretrained weights)"
+  num_classes: 4
+  drop_rate: 0.2
+  drop_path_rate: 0.1
+
+training:
+  batch_size: 16
+  epochs: 25
+  optimizer: "AdamW"
+  lr: 0.0003
+  backbone_lr: 0.0001
+  weight_decay: 0.01
+  label_smoothing: 0.1
+  use_class_weights: true
+  scheduler: "CosineAnnealingLR"
+  warmup_epochs: 3
+  min_lr: 0.000001
+  use_amp: true
+  grad_clip_norm: 1.0
+  num_workers: 0
+  pin_memory: true
+  save_best_metric: "val_f1_macro"
+  best_model_filename: "best_model.pth"
+  last_model_filename: "last_model.pth"
+  history_filename: "training_history.csv"
+
+evaluation:
+  probabilities_csv: "test_probabilities_detail.csv"
+  ece_num_bins: 10
+  low_confidence_threshold: 0.70
+  ambiguous_margin_threshold: 0.25

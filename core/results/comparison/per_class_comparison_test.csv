@@ -1,0 +1,7 @@
+Kelas Motif,Support,EffNetV2-S Precision (%),ResNet50 Precision (%),EffNetV2-S Recall (%),ResNet50 Recall (%),EffNetV2-S F1-Score (%),ResNet50 F1-Score (%),Delta F1 (%),Model Unggul (F1)
+dekoratif,27,75.76,80.0,92.59,88.89,83.33,84.21,-0.88,ResNet50
+fauna,23,73.91,78.95,73.91,65.22,73.91,71.43,2.48,EfficientNetV2-S
+flora,27,85.71,86.96,66.67,74.07,75.0,80.0,-5.0,ResNet50
+geometris,20,80.0,72.0,80.0,90.0,80.0,80.0,0.0,EfficientNetV2-S
+MACRO AVERAGE,97,78.84,79.48,78.29,79.55,78.06,78.91,-0.85,ResNet50
+WEIGHTED AVERAGE,97,78.97,80.04,78.35,79.38,78.09,79.14,-1.05,ResNet50

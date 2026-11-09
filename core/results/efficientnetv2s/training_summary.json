@@ -1,0 +1,36 @@
+{
+  "architecture": "tf_efficientnetv2_s.in21k_ft_in1k",
+  "input_resolution": [
+    384,
+    384
+  ],
+  "total_parameters": 20182612,
+  "trainable_parameters": 20182612,
+  "device": "cuda (NVIDIA GeForce RTX 5050 Laptop GPU)",
+  "epochs": 25,
+  "batch_size": 16,
+  "head_lr": 0.0003,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "use_class_weights": true,
+  "use_amp": true,
+  "total_training_time_sec": 628.2,
+  "best_epoch": 18,
+  "best_metrics": {
+    "train_loss": 0.49594,
+    "val_loss": 0.779098,
+    "train_acc": 0.960836,
+    "val_acc": 0.824742,
+    "val_f1_macro": 0.828771,
+    "val_precision_macro": 0.828343,
+    "val_recall_macro": 0.82967
+  },
+  "last_metrics": {
+    "train_loss": 0.463424,
+    "val_loss": 0.783122,
+    "train_acc": 0.980418,
+    "val_acc": 0.824742,
+    "val_f1_macro": 0.824657
+  }
+}

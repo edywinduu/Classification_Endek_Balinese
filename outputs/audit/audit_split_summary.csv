@@ -1,0 +1,5 @@
+Split,Total .jpg,Total .xml,Pasangan Valid (.jpg + .xml),Orphan .jpg (Tanpa XML),Orphan .xml (Tanpa JPG),Corrupt .jpg,Corrupt .xml
+train,0,0,0,0,0,0,0
+valid,0,0,0,0,0,0,0
+test,0,0,0,0,0,0,0
+TOTAL,0,0,0,0,0,0,0
