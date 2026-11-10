@@ -31,6 +31,10 @@ class PredictionController extends Controller
 
         if ($response->successful()) {
             $result = $response->json();
+
+            if (isset($result['probabilities']) && is_array($result['probabilities'])) {
+                arsort($result['probabilities']);
+            }
             
             // 3. Kembalikan data hasil prediksi BESERTA path gambar yang diunggah
             return back()->with([

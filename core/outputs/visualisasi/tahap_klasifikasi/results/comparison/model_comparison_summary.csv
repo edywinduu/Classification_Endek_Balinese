@@ -1,0 +1,24 @@
+Kategori,Metrik,EfficientNetV2-S,ResNet50,Selisih (EffNetV2-S - ResNet50),Model Unggul
+Arsitektur & Kapasitas,Backbone (timm),tf_efficientnetv2_s.in21k_ft_in1k,resnet50.a1_in1k,-,-
+Arsitektur & Kapasitas,Jumlah Parameter (Juta),20.18,23.52,-3.34 M,EfficientNetV2-S (Lebih Ringan)
+Arsitektur & Kapasitas,Ukuran Checkpoint (MB),232.2,269.56,-37.36 MB,EfficientNetV2-S (Lebih Kecil)
+Validation Split (n=105),Best Epoch (dari 25),20,22,-2,-
+Validation Split (n=105),Validation Accuracy (%),85.71,83.81,+1.90%,EfficientNetV2-S
+Validation Split (n=105),Validation Macro Precision (%),85.11,81.02,+4.09%,EfficientNetV2-S
+Validation Split (n=105),Validation Macro Recall (%),87.73,86.34,+1.39%,EfficientNetV2-S
+Validation Split (n=105),Validation Macro F1-Score (%),85.84,83.15,+2.69%,EfficientNetV2-S
+Test Split Independen (n=102),Test Accuracy (%),85.29,82.35,+2.94%,EfficientNetV2-S
+Test Split Independen (n=102),Test Macro Precision (%),83.78,79.74,+4.04%,EfficientNetV2-S
+Test Split Independen (n=102),Test Macro Recall (%),85.63,80.97,+4.66%,EfficientNetV2-S
+Test Split Independen (n=102),Test Macro F1-Score (%),84.59,80.19,+4.40%,EfficientNetV2-S
+Test Split Independen (n=102),Test Weighted Precision (%),85.4,82.98,+2.42%,EfficientNetV2-S
+Test Split Independen (n=102),Test Weighted Recall (%),85.29,82.35,+2.94%,EfficientNetV2-S
+Test Split Independen (n=102),Test Weighted F1-Score (%),85.26,82.55,+2.71%,EfficientNetV2-S
+Test Split Independen (n=102),Test Macro ROC-AUC (%),97.22,95.39,+1.83%,EfficientNetV2-S
+Test Split Independen (n=102),Test Macro PR-AUC (%),93.48,89.75,+3.73%,EfficientNetV2-S
+Kalibrasi Probabilitas,Expected Calibration Error / ECE (%),10.79,6.39,+4.40%,ResNet50
+Kalibrasi Probabilitas,Multi-class Brier Score,0.2113,0.2544,-0.0431,EfficientNetV2-S
+"Waktu, Latensi & Memori",Total Durasi Training 25 Epoch (s),807.9,868.4,-60.5 s,EfficientNetV2-S
+"Waktu, Latensi & Memori",Inference Latency Batch=1 (ms/citra),17.97,10.0,+7.97 ms,ResNet50
+"Waktu, Latensi & Memori",Inference Latency Batch=16 (ms/citra),6.98,6.4,+0.58 ms,ResNet50
+"Waktu, Latensi & Memori",Peak Inference GPU Memory Batch=16 (MB),727.67,894.08,-166.41 MB,EfficientNetV2-S

@@ -1,0 +1,40 @@
+{
+  "architecture": "resnet50.a1_in1k",
+  "pretrained_source": "timm/resnet50.a1_in1k",
+  "pretrained_url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-rsb-weights/resnet50_a1_0-14fe96d1.pth",
+  "input_resolution": [
+    384,
+    384
+  ],
+  "total_parameters": 23516228,
+  "trainable_parameters": 23516228,
+  "checkpoint_size_mb": 269.56,
+  "peak_training_vram_mb": 2498.06,
+  "device": "cuda (NVIDIA GeForce RTX 5050 Laptop GPU)",
+  "epochs": 25,
+  "batch_size": 16,
+  "head_lr": 0.0003,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "use_class_weights": true,
+  "use_amp": true,
+  "total_training_time_sec": 868.4,
+  "best_epoch": 22,
+  "best_metrics": {
+    "train_loss": 0.485202,
+    "val_loss": 0.782371,
+    "train_acc": 0.965625,
+    "val_acc": 0.838095,
+    "val_f1_macro": 0.831486,
+    "val_precision_macro": 0.810186,
+    "val_recall_macro": 0.863362
+  },
+  "last_metrics": {
+    "train_loss": 0.468319,
+    "val_loss": 0.785502,
+    "train_acc": 0.975,
+    "val_acc": 0.819048,
+    "val_f1_macro": 0.810158
+  }
+}

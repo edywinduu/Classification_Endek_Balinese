@@ -1,0 +1,43 @@
+{
+  "stage": "Tahap 8: Optimasi Inferensi Tanpa Retraining (Multi-Crop TTA, Soft-Voting Ensemble, Temperature Scaling, & Ambiguity Threshold)",
+  "seed": 42,
+  "input_resolution": "384x384",
+  "tta_scheme": "Resize(416) -> FiveCrop(384) + HorizontalFlip (10 Views)",
+  "temperature_scaling": {
+    "T_efficientnetv2_s_base": 0.76,
+    "T_resnet50_base": 0.695,
+    "T_efficientnetv2_s_tta": 0.695,
+    "T_resnet50_tta": 0.955,
+    "T_ensemble_post": 0.865,
+    "effnetv2_s_test_ece_before_pct": 10.79,
+    "effnetv2_s_test_ece_after_pct": 5.81,
+    "resnet50_test_ece_before_pct": 6.39,
+    "resnet50_test_ece_after_pct": 4.57
+  },
+  "soft_voting_ensemble": {
+    "optimal_weight_effnetv2_s": 0.44,
+    "optimal_weight_resnet50": 0.56,
+    "val_accuracy_pct": 86.67,
+    "val_macro_f1_pct": 87.04,
+    "test_accuracy_pct": 88.24,
+    "test_top2_accuracy_pct": 95.1,
+    "test_macro_precision_pct": 86.13,
+    "test_macro_recall_pct": 87.73,
+    "test_macro_f1_pct": 86.79,
+    "test_weighted_f1_pct": 88.26,
+    "test_macro_roc_auc_pct": 96.95,
+    "test_macro_pr_auc_pct": 93.41,
+    "test_ece_pct": 9.13,
+    "test_brier_score": 0.1921,
+    "test_correct_count": 90,
+    "test_error_count": 12
+  },
+  "ambiguity_thresholding": {
+    "confidence_threshold": 0.6,
+    "margin_threshold": 0.35,
+    "tahap4_15_errors_caught_on_baseline": 12,
+    "tahap4_15_errors_caught_on_baseline_pct": 80.0,
+    "tahap4_15_errors_corrected_by_ensemble_tta": 5,
+    "tahap4_15_errors_top2_hit_on_ensemble_tta": 10
+  }
+}

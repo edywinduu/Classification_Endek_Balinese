@@ -1,4 +1,4 @@
-# ==============================================================================
+﻿# ==============================================================================
 # CENTRALIZED CONFIGURATION: Pure Single-Label Image Classification
 # Architecture : ResNet50 (timm / torchvision Comparison Baseline)
 # Dataset      : Balinese Endek Woven Fabric (4 Motif Classes)
@@ -12,7 +12,7 @@ project:
   seed: 42
 
 paths:
-  raw_dataset_dir: "Endek Dataset Anoted-Single.v1-v1-single-anotation.voc"
+  raw_dataset_dir: "dataset_2"
   audit_output_dir: "outputs/audit"
   classification_dataset_dir: "outputs/dataset_classification"
   model_output_dir: "outputs/models/resnet50"

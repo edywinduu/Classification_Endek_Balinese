@@ -1,0 +1,4 @@
+Kelompok Sampel,Jumlah Citra (n),Mean Top-1 Conf,Median Top-1 Conf,Min Top-1 Conf,Mean Margin (ΔP),Median Margin (ΔP),Mean Entropy H (bits),Median Entropy H (bits)
+Prediksi Benar (Correct),87,0.8015,0.8553,0.3551,0.688,0.779,0.8764,0.8073
+Prediksi Salah (Misclassified),15,0.5375,0.502,0.3476,0.2541,0.2042,1.5191,1.5817
+Seluruh Sampel Uji (All Test),102,0.7627,0.8209,0.3476,0.6242,0.7346,0.9709,0.9451

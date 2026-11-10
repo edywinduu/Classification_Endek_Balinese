@@ -1,7 +1,7 @@
 Kelas Motif,Support,EffNetV2-S Precision (%),ResNet50 Precision (%),EffNetV2-S Recall (%),ResNet50 Recall (%),EffNetV2-S F1-Score (%),ResNet50 F1-Score (%),Delta F1 (%),Model Unggul (F1)
-dekoratif,38,86.49,82.05,84.21,84.21,85.33,83.12,2.21,EfficientNetV2-S
-fauna,11,75.0,61.54,81.82,72.73,78.26,66.67,11.59,EfficientNetV2-S
-flora,32,86.67,89.66,81.25,81.25,83.87,85.25,-1.38,ResNet50
-geometris,21,86.96,85.71,95.24,85.71,90.91,85.71,5.2,EfficientNetV2-S
-MACRO AVERAGE,102,83.78,79.74,85.63,80.97,84.59,80.19,4.4,EfficientNetV2-S
-WEIGHTED AVERAGE,102,85.4,82.98,85.29,82.35,85.26,82.55,2.71,EfficientNetV2-S
+dekoratif,27,75.76,80.0,92.59,88.89,83.33,84.21,-0.88,ResNet50
+fauna,23,73.91,78.95,73.91,65.22,73.91,71.43,2.48,EfficientNetV2-S
+flora,27,85.71,86.96,66.67,74.07,75.0,80.0,-5.0,ResNet50
+geometris,20,80.0,72.0,80.0,90.0,80.0,80.0,0.0,EfficientNetV2-S
+MACRO AVERAGE,97,78.84,79.48,78.29,79.55,78.06,78.91,-0.85,ResNet50
+WEIGHTED AVERAGE,97,78.97,80.04,78.35,79.38,78.09,79.14,-1.05,ResNet50
